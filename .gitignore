@@ -1,0 +1,42 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# uv related files
+.uv/
+
+# Environment variables
+.env
+*.env
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Coverage and test reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Build files
+build/
+dist/
+wheels/
+*.egg-info/
+
